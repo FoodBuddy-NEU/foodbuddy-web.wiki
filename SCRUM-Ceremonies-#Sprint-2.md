@@ -78,3 +78,15 @@ Breaking large features into smaller, trackable stories improved estimation accu
 * Code Review Effectiveness: GitHub workflow (#31) ensured every merge was reviewed and linted, enhancing code consistency and maintainability.
 
 
+### **Action Items with Owners (Completed in Sprint 2)**
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-c43b4713-7fff-b3dd-79ea-e39b0fafd858"><div dir="ltr" style="margin-left:0pt;" align="left">
+Improvement Implemented | Owner | Result
+-- | -- | --
+Added FoodBuddy logo, homepage description, and Favicon to establish brand identity (#30) | Yu & Yachen | Implemented and deployed on homepage
+Added Yelp data and image source credit at bottom of restaurant detail pages (#29) | Yu | Completed and verified in deployed version
+Built functional contact form and menu feedback forms for both users and restaurant owners (#32 & #33) | Yu & Yangcheng | Fully working; submissions stored in Firebase
+Integrated distance display on restaurant cards (#26) | Yu | Implemented and formatted for consistency
+Added dark/light mode toggle with improved button contrast and accessibility (#34) | Yu | Completed; persistent state across sessions
+Established CI/CD pipeline and GitHub branch protection for stable automated deployment (#27 & #31) | Yachen & Yu | CI checks and protected branches now active
+
+</div><br /></b>
