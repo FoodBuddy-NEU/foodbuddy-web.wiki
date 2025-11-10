@@ -27,7 +27,7 @@ Action plan:
 * Feature-based ownership assigned to ensure accountability and reduce context switching.
 
 
-**## Sprint 2 Capacity Planning**
+## **Sprint 2 Capacity Planning**
 
 For Sprint 2, we made a realistic commitment based on the previous sprint’s velocity of 45 points and the team’s availability. The new sprint included a total of 61 story points, reflecting improved confidence in estimation and workload balance.
 
