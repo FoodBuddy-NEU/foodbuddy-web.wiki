@@ -54,3 +54,10 @@ Format: Live demo held October 30 during class, presenting the deliverables comp
 **Follow-Up (Planned for Sprint 2)**
 All feedback from this review was converted into Sprint 2 stories and successfully implemented to enhance FoodBuddy’s brand identity, usability, and technical stability.
 
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-1cd30062-7fff-1624-77e1-7ccfde3b4346"><h3 dir="ltr" style="line-height:1.38;margin-top:14pt;margin-bottom:4pt;"><span style="font-size:13pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Sprint Retrospective (7 points)</span></h3><h4 dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:2pt;"><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Velocity Analysis</span></h4><div dir="ltr" style="margin-left:0pt;" align="left">
+Sprint | Planned Points | Actual Completed | Notes
+-- | -- | -- | --
+Sprint 1 | 32 | 32 | Lack of CI/CD process slowed initial progress but did not impact delivery.
+Sprint 2 | 63 | 63 | All features completed on schedule with no carry-overs.
+
+</div></b>
