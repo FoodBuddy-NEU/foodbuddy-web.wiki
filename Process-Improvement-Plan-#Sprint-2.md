@@ -15,7 +15,7 @@ What didn’t work well:
 * Estimations were not always proportional to task complexity due to unclear acceptance criteria.
 
 
-**## Ticket Quality Improvements**
+## **Ticket Quality Improvements**
 
 To address the above issues, we planned the following improvements:
 * Improve ticket granularity: In Sprint 2, we split large tickets into smaller, feature-based tasks (e.g., separating “Display restaurant pictures” from “Implement restaurant detail page”).
