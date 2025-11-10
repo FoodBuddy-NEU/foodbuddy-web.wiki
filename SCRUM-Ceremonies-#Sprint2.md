@@ -21,16 +21,16 @@
 
 ## **Sprint Review with Product Owner**
 ### **Product Owner Demonstration**
-**Format: Live demo held October 30 during class, presenting the deliverables completed in Sprint 1 (Oct 22 – Oct 26) through the deployed FoodBuddy web application.**
+Format: Live demo held October 30 during class, presenting the deliverables completed in Sprint 1 (Oct 22 – Oct 26) through the deployed FoodBuddy web application.
 
-Completed Acceptance Criteria Demonstrated in Deployed Environment:
-Restaurant Listings: Implemented a working restaurant list and detail view displaying mock restaurant data with names, cuisine types, ratings, and price indicators.
-Restaurant Search & Filter: Added search, sorting, and filter features to help users locate restaurants efficiently.
-Deal Information: Created a dedicated page for restaurant deals with description and pricing details.
-Frontend Migration: Rebuilt the app from React Native / Expo Go to a web application using Next.js and React for broader usability and public testing.
-Deployment: Successfully hosted on Vercel, allowing the Product Owner to access and test the application without installations.
-UI Foundations: Established responsive layouts, consistent styling, and reusable components for restaurant cards and detail pages.
-Documentation: Added a comprehensive README file covering local setup, development workflow, and testing instructions.
+**Completed Acceptance Criteria Demonstrated in Deployed Environment:**
+* Restaurant Listings: Implemented a working restaurant list and detail view displaying mock restaurant data with names, cuisine types, ratings, and price indicators.
+* Restaurant Search & Filter: Added search, sorting, and filter features to help users locate restaurants efficiently.
+* Deal Information: Created a dedicated page for restaurant deals with description and pricing details.
+* Frontend Migration: Rebuilt the app from React Native / Expo Go to a web application using Next.js and React for broader usability and public testing.
+* Deployment: Successfully hosted on Vercel, allowing the Product Owner to access and test the application without installations.
+* UI Foundations: Established responsive layouts, consistent styling, and reusable components for restaurant cards and detail pages.
+* Documentation: Added a comprehensive README file covering local setup, development workflow, and testing instructions.
 
 ### **Product Owner Feedback Captured (Based on Sprint 1 Results)**
 **Met / Exceeded Expectations:**
