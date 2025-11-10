@@ -15,9 +15,10 @@
 * Blockers Discussed: Minor CSS conflicts during theme merge → resolved by centralizing theme context logic.
 * Burn Chart Trend: Smooth decline to ≈ 30 remaining points; no new blockers introduced.
 
-(Burndown chart shows steady progress from ≈ 63 → 0 points across 14 days, indicating consistent velocity and balanced workload.)
 
 <img width="1000" height="500" alt="c92a26cac1662c72a1c43503f7e48f5c" src="https://github.com/user-attachments/assets/d8f20ae0-3407-4feb-b704-ae35dca7f01e" />
+
+(Burndown chart shows steady progress from ≈ 63 → 0 points across 14 days; indicating consistent velocity and balanced workload.)
 
 ## **Sprint Review with Product Owner**
 ### **Product Owner Demonstration**
