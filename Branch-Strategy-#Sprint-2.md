@@ -14,3 +14,21 @@ Examples: feat/user-auth
 
 **Flow:**
 feat/* → PR → dev-test → QA, CI pass → PR → main (deployment)
+
+## **Branch protection rules configured**
+
+**main branch protection**
+* ✅ Requires at least 1 PR review approval before merging.
+* ✅ Requires passing CI checks (GitHub Actions build + lint).
+* ✅ Direct commits blocked — no force-pushes; only merges through approved PRs.
+* ✅ Status checks enforced — all commits must pass before merging.
+
+**dev-test branch protection**
+* ✅ Requires at least 1 PR review approval before merging.
+* ✅ Requires passing CI checks (build + lint).
+* ✅ Direct commits blocked to keep the testing environment stable.
+* ✅ Used for integration testing before promoting to main.
+
+**Evidence: **GitHub Settings → Branches screenshot shows required status checks and “restrict who can push” enabled for both main and dev-test, ensuring consistent code-review enforcement and CI validation across the entire workflow.
+
+<img width="2302" height="382" alt="image" src="https://github.com/user-attachments/assets/f59e7910-3d38-4fe5-aadc-59ffcd82baa1" />
