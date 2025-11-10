@@ -86,6 +86,7 @@ Added FoodBuddy logo, homepage description, and Favicon to establish brand ident
 Added Yelp data and image source credit at bottom of restaurant detail pages (#29) | Yu | Completed and verified in deployed version
 Built functional contact form and menu feedback forms for both users and restaurant owners (#32 & #33) | Yu & Yangcheng | Fully working; submissions stored in Firebase
 Integrated distance display on restaurant cards (#26) | Yu | Implemented and formatted for consistency
+Allow users to bookmark restaurants (#15) | Yangcheng | Implement working bookmark page and button
 Added dark/light mode toggle with improved button contrast and accessibility (#34) | Yu | Completed; persistent state across sessions
 Established CI/CD pipeline and GitHub branch protection for stable automated deployment (#27 & #31) | Yachen & Yu | CI checks and protected branches now active
 
