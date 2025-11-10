@@ -31,4 +31,4 @@ feat/* → PR → dev-test → QA, CI pass → PR → main (deployment)
 
 Evidence: GitHub Settings → Branches screenshot shows required status checks and “restrict who can push” enabled for both main and dev-test, ensuring consistent code-review enforcement and CI validation across the entire workflow.
 
-<img width="2302" height="300" alt="image" src="https://github.com/user-attachments/assets/f59e7910-3d38-4fe5-aadc-59ffcd82baa1" />
+<img width="1000" height="200" alt="image" src="https://github.com/user-attachments/assets/f59e7910-3d38-4fe5-aadc-59ffcd82baa1" />
