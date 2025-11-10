@@ -67,3 +67,14 @@ Sprint 2 | 63 | 63 | All features completed on schedule with no carry-overs.
 **Comparison and Lessons Learned:**
 Breaking large features into smaller, trackable stories improved estimation accuracy and team focus. A stable CI pipeline in Sprint 2 enabled continuous delivery and consistent velocity.
 
+### **Process Retrospective**
+* What Went Well (celebrate wins!): ✅ Clear communication, smooth frontend-backend collaboration, and on-time delivery of all planned scope.
+* What Could Be Better:  Automated github actions could’ve been implemented earlier, we weren’t checking build errors before push which delayed QA a lot
+* Specific Improvements for Sprint 3: Implement ESLint + npm build pre-commit hooks and set up automatic preview deployments for each PR to speed up QA.
+
+### **New Practices Evaluation**
+* Testing: Unit tests for Auth and Distance features (~70 % coverage)
+* CI/CD Pain Points: Early Vercel build failures due to missing Firebase keys → resolved by centralizing .env configuration.
+* Code Review Effectiveness: GitHub workflow (#31) ensured every merge was reviewed and linted, enhancing code consistency and maintainability.
+
+
