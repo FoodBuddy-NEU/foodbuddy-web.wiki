@@ -26,15 +26,15 @@ During class, the team conducted a live demo of all completed Sprint 2 features.
 ### Product Owner Feedback
 The Product Owner expressed that the team’s overall progress was strong and aligned with expectations. The core functionalities delivered in Sprint 2 were approved. However, several areas for improvement were identified:
 ### Increase ticket granularity
-Current tickets are too broad and combine multiple tasks
-Future tickets should be broken down into smaller, measurable items for better scope clarity and tracking
-Reduce inflated effort point totals
-Too many tickets were assigned high point values
-The PO recommended recalibrating point estimates and trimming total effort for better sprint sizing
+* Current tickets are too broad and combine multiple tasks
+* Future tickets should be broken down into smaller, measurable items for better scope clarity and tracking
+* Reduce inflated effort point totals
+* Too many tickets were assigned high point values
+* The PO recommended recalibrating point estimates and trimming total effort for better sprint sizing
 
 Optimize CI pipeline testing time
-The current CI pipeline runs slow and blocks PR merges
-The PO emphasized improving test efficiency to avoid development bottlenecks
+* The current CI pipeline runs slowly and blocks PR merges
+* The PO emphasized improving test efficiency to avoid development bottlenecks
 
 ## **Sprint Retrospective**
 ### **Velocity Analysis**
