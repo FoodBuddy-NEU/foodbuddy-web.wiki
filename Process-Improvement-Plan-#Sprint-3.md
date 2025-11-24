@@ -90,3 +90,24 @@ CI workflow improved:
 * Run quick lint/tests on PR branches
 
 ## Sprint 3 Capacity Planning:
+
+### 1. Velocity Basis
+Because Sprint 2 story points were inflated, we recalibrated our estimation scale in Sprint 3.
+Thus, although Sprint 3 velocity appears lower numerically, the team’s actual productivity has not decreased—the points are simply estimated in smaller chunks.
+
+### 2. Team Availability
+All team members are available for the full sprint, but with the following considerations:
+One member assisting with API integration
+
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-fddb58bd-7fff-3e25-f84d-1634b2cd38f8"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Based on realistic velocity and new point scale, Sprint 3 commits to:</span></p><div dir="ltr" style="margin-left:0pt;" align="left">
+Task | Effort Points | Assignee
+-- | -- | --
+Implement restaurant search by “healthy” and “low-cost” tags (#16) | 3 | Yu Chen
+Tag deals with “Solo-Meal” (#15) | 3 | Yu Chen
+Group creation & invitation (#14) | 13 | Mason & Yangcheng
+Implement API for tags using LLM (#13) | 13 | Yu Chen
+Fix light mode tag display issue (#46) | 8 | Yu Chen
+Implement user profile (#50) | 5 | Yu Chen
+Implement Email verification (#55) | 8 | Yu Chen
+
+</div></b>
