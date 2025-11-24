@@ -1,4 +1,4 @@
-<img width="2824" height="1251" alt="output" src="https://github.com/user-attachments/assets/f39ae0e9-a19f-4d37-9a5a-4fe1de95c733" />
+<img width="1000" height="500" alt="output" src="https://github.com/user-attachments/assets/f39ae0e9-a19f-4d37-9a5a-4fe1de95c733" />
 ## **Burndown Chart Reflection**
 
 This sprint’s burndown chart shows the progression of our work from MVRs Sprint 2 to Sprint 3, comparing our actual progress against the ideal linear burn line. The ideal line represents a steady and consistent reduction of story points across the sprint, while the actual line reflects the real pace at which we completed tasks. The chart tracks Days (X-axis) against Remaining Story Points (Y-axis) and was updated several times each week, usually after major task completions. It remained visible in our retrospective documentation and was referenced frequently in our standup notes to help guide our discussions.
