@@ -1,9 +1,9 @@
 ## **Daily Standups**
 
 ### Standup #1 – Week 1
-Issues / Story Points Referenced:
+### Issues / Story Points Referenced:
 * #16 (Restaurant Search by Tags – 3 pts), #15 (Solo-Meal Tag – 3 pts)
-Blockers Discussed:
+### Blockers Discussed:
 * CI pipeline running full E2E tests on every push caused long delays. Began adjusting workflow and caching strategy.
 
 ### Standup #2 – Mid-Sprint
