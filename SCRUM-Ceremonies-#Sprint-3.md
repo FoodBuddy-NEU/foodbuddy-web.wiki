@@ -1,21 +1,31 @@
 ## **Daily Standups**
 
 ### Standup #1 – Week 1
-### Issues / Story Points Referenced:
+Issues / Story Points Referenced:
+
 * #16 (Restaurant Search by Tags – 3 pts), #15 (Solo-Meal Tag – 3 pts)
-### Blockers Discussed:
+
+Blockers Discussed:
+
 * CI pipeline running full E2E tests on every push caused long delays. Began adjusting workflow and caching strategy.
 
 ### Standup #2 – Mid-Sprint
+
 Issues / Story Points Referenced:
 * #13 (LLM Tag API – 13 pts), #14 (Group Creation & Invitation – 13 pts)
+
 Blockers Discussed:
+
 * LLM API integration produced inconsistent outputs between local and deployed environments; resolved with schema tweaks and additional test cycles.
 
-Standup #3 – Final Week
+### Standup #3 – Final Week
+
 Issues / Story Points Referenced:
+
 * #46 (Fix Light-Mode Tag Display – 8 pts), #50 (User Profile – 5 pts), #55 (Email Verification – 8 pts)
+
 Blockers Discussed:
+
 * Firebase email verification setup required additional configuration; minor UI bugs surfaced during light-mode QA and were addressed before deployment.
 
 
