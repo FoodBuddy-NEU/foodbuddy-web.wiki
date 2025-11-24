@@ -28,7 +28,7 @@ Blockers Discussed:
 
 * Firebase email verification setup required additional configuration; minor UI bugs surfaced during light-mode QA and were addressed before deployment.
 
-<img width="2824" height="1251" alt="7c3e981df2318968b686bf9bf2e3c924" src="https://github.com/user-attachments/assets/a3dc7d9b-4abf-4a29-85da-fc5897380da5" />
+<img width="2824" height="800" alt="7c3e981df2318968b686bf9bf2e3c924" src="https://github.com/user-attachments/assets/a3dc7d9b-4abf-4a29-85da-fc5897380da5" />
 
 
 ## **Sprint Review with Product Owner**
