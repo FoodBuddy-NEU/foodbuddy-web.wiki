@@ -111,3 +111,12 @@ Implement user profile (#50) | 5 | Yu Chen
 Implement Email verification (#55) | 8 | Yu Chen
 
 </div></b>
+
+### 4. Buffer for New Practices
+
+Allocate buffer for:
+* Running local E2E tests prior to merging
+* Code review improvements
+* Ticket refinement meetings
+
+This ensures new processes do not negatively impact delivery.
