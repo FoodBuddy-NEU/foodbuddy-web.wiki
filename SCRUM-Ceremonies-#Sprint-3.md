@@ -17,7 +17,6 @@
 ### **Product Owner Demonstration**
 Format: Live demo held during class, presenting the deliverables completed in Sprint 2 through the deployed FoodBuddy web application.
 
-### Product Owner Demonstration
 During class, the team conducted a live demo of all completed Sprint 2 features. The demonstration focused on:
 * Meeting acceptance criteria for each completed ticket
 * Showing new features working in the deployed environment
