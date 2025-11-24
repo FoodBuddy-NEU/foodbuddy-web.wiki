@@ -52,4 +52,41 @@ No major spillover items were carried into Sprint 3.
 
 ## Ticket Quality Improvements:
 
+### 1. Improved Granularity
+Limit large issues and break them into sub-tasks.
+
+Target scale:
+* 1–3 points: small UI updates, styling fixes, static text changes
+* 5–8 points: feature additions with moderate complexity
+* 13+ points: reserved only for multi-layer features and split whenever possible
+
+Ensure each ticket has:
+* Clear acceptance criteria
+* Clear definition of done
+* Assigned owner(s)
+
+
+### 2. Enhanced Acceptance Criteria
+
+All Sprint 3 tickets include:
+* Specific functional outputs
+* UI/UX expectations
+* Error-handling behaviors
+* Deployment expectation (if applicable)
+
+### 3. Better Estimation Practices
+* Use Sprint 2 data to calibrate point sizes (we previously overestimated).
+* Smaller point granularity results in more accurate velocity tracking.
+
+### 4. CI/CD-Related Process Improvements
+* E2E testing now only runs on main branch
+* This prevents unnecessary test runs on feature branches.
+
+Developers first run E2E tests locally with more parallel workers than GitHub’s limit. → Faster debugging and fewer wasted CI cycles.
+
+CI workflow improved:
+* Cache dependencies
+* Separate unit tests from E2E tests
+* Run quick lint/tests on PR branches
+
 ## Sprint 3 Capacity Planning:
