@@ -1,16 +1,22 @@
 ## **Daily Standups**
 
-**Standup #1 – Oct 29**
-* Issues / Story Points Referenced: #27 (Code Refactoring from Sprint 1 – 3 pts), #31 (Set Up Code Review Process on GitHub – 5 pts)
-* Blockers Discussed: Needed automated build and lint checks → resolved by configuring GitHub Actions for CI.
+### Standup #1 – Week 1
+Issues / Story Points Referenced:
+* #16 (Restaurant Search by Tags – 3 pts), #15 (Solo-Meal Tag – 3 pts)
+Blockers Discussed:
+* CI pipeline running full E2E tests on every push caused long delays. Began adjusting workflow and caching strategy.
 
-**Standup #2 – Nov 2**
-* Issues / Story Points Referenced: #24 (Display Restaurant Pictures – 5 pts), #28 (Implement User Account Creation & Login – 8 pts)
-* Blockers Discussed: Google Auth redirect URL failed on Vercel; fixed by adding the authorized domain in Firebase console.
+### Standup #2 – Mid-Sprint
+Issues / Story Points Referenced:
+* #13 (LLM Tag API – 13 pts), #14 (Group Creation & Invitation – 13 pts)
+Blockers Discussed:
+* LLM API integration produced inconsistent outputs between local and deployed environments; resolved with schema tweaks and additional test cycles.
 
-**Standup #3 – Nov 6**
-* Issues / Story Points Referenced: #30 (Add Logo and Short Description – 5 pts), #34 (Implement Light/Dark Mode Switch – 3 pts)
-* Blockers Discussed: Minor CSS conflicts during theme merge → resolved by centralizing theme context logic.
+Standup #3 – Final Week
+Issues / Story Points Referenced:
+* #46 (Fix Light-Mode Tag Display – 8 pts), #50 (User Profile – 5 pts), #55 (Email Verification – 8 pts)
+Blockers Discussed:
+* Firebase email verification setup required additional configuration; minor UI bugs surfaced during light-mode QA and were addressed before deployment.
 
 
 ## **Sprint Review with Product Owner**
