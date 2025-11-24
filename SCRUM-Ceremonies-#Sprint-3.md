@@ -51,40 +51,62 @@ Optimize CI pipeline testing time
 * The current CI pipeline runs slowly and blocks PR merges
 * The PO emphasized improving test efficiency to avoid development bottlenecks
 
-## **Sprint Retrospective**
-### **Velocity Analysis**
-<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-b3cf28c8-7fff-8343-3733-1f2bd9a53aef"><div dir="ltr" style="margin-left:0pt;" align="left">
-Sprint | Planned Points | Actual Completed | Notes
--- | -- | -- | --
-Sprint 1 | 32 | 32 | Lack of CI/CD process slowed initial progress but did not impact delivery.
-Sprint 2 | 63 | 63 | All features completed on schedule with no carry-overs.
+## Sprint Retrospective
 
-</div></b>
+### Velocity Analysis
+* Sprint 1 Velocity: ~42 points
+* Sprint 2 Planned: ~63 points
+* Sprint 2 Actual: ~63 points
 
-**Comparison and Lessons Learned:**
-Breaking large features into smaller, trackable stories improved estimation accuracy and team focus. A stable CI pipeline in Sprint 2 enabled continuous delivery and consistent velocity.
+### Comparison & Lessons Learned:
+Sprint 2 appeared highly productive on paper, but the velocity was inflated due to over-estimation (many tickets were assigned 8–13 points despite moderate complexity). After recalibration, the team agreed that smaller and more consistent point values would create a more realistic velocity baseline for Sprint 3.
 
-### **Process Retrospective**
-* What Went Well (celebrate wins!): ✅ Clear communication, smooth frontend-backend collaboration, and on-time delivery of all planned scope.
-* What Could Be Better:  Automated github actions could’ve been implemented earlier, we weren’t checking build errors before push which delayed QA a lot
-* Specific Improvements for Sprint 3: Implement ESLint + npm build pre-commit hooks and set up automatic preview deployments for each PR to speed up QA.
+### Process Retrospective
 
-### **New Practices Evaluation**
-* Testing: Unit tests for Auth and Distance features (~70 % coverage)
-* CI/CD Pain Points: Early Vercel build failures due to missing Firebase keys → resolved by centralizing .env configuration.
-* Code Review Effectiveness: GitHub workflow (#31) ensured every merge was reviewed and linted, enhancing code consistency and maintainability.
+What Went Well
+* All major Sprint 2 items were fully delivered, with no spillover into Sprint 3.
+* Significant UI/UX improvements shipped successfully (branding, dark/light mode, distance display).
+* User-facing features such as bookmark persistence and contact forms worked reliably in production.
+* CI/CD pipeline with branch protection improved code stability and ensured safer merges.
 
+What Could Be Better
+* E2E tests triggered on every branch push caused major slowdowns.
+* Ticket point estimates were too large and inconsistent.
+* Some tickets combined multiple tasks (UI + backend + deployment), reducing clarity and ownership.
 
-### **Action Items with Owners (Completed in Sprint 2)**
-<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-c43b4713-7fff-b3dd-79ea-e39b0fafd858"><div dir="ltr" style="margin-left:0pt;" align="left">
-Improvement Implemented | Owner | Result
--- | -- | --
-Added FoodBuddy logo, homepage description, and Favicon to establish brand identity (#30) | Yu & Yachen | Implemented and deployed on homepage
-Added Yelp data and image source credit at bottom of restaurant detail pages (#29) | Yu | Completed and verified in deployed version
-Built functional contact form and menu feedback forms for both users and restaurant owners (#32 & #33) | Yu & Yangcheng | Fully working; submissions stored in Firebase
-Integrated distance display on restaurant cards (#26) | Yu | Implemented and formatted for consistency
-Allow users to bookmark restaurants (#15) | Yangcheng | Implement working bookmark page and button
-Added dark/light mode toggle with improved button contrast and accessibility (#34) | Yu | Completed; persistent state across sessions
-Established CI/CD pipeline and GitHub branch protection for stable automated deployment (#27 & #31) | Yachen & Yu | CI checks and protected branches now active
+Improvements for Sprint 3
+* Use smaller point ranges (1–8) and break all features into well-scoped subtasks.
+* Add clear acceptance criteria and definition of done for every story.
+* Run E2E tests only on main and rely on local parallel test runs for speed.
+* Increase frequency of ticket refinement and code review touchpoints.
 
-</div><br /></b>
+### New Practices Evaluation
+
+Testing
+* Local E2E testing improved reliability once developers began running tests before opening PRs.
+* However, GitHub E2E execution remained slow until caching was introduced.
+
+CI/CD Pain Points
+* CI was the team’s biggest bottleneck early in the sprint.
+* Long queues occurred due to full test suite execution and lack of caching.
+* Improvements (dependency caching + separating PR lint/unit tests from E2E) made late-sprint development noticeably faster.
+
+Code Review Effectiveness
+* Branch protection ensured high-quality merges.
+* Review comments were meaningful, and PRs became more focused after tickets were broken down.
+* Adding pre-merge checks reduced the risk of regressions.
+
+<h3 data-start="2538" data-end="2572"><strong data-start="2542" data-end="2572">Action Items (with Owners)</strong></h3>
+<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
+Action Item | Owner
+-- | --
+Reduce point inflation and adopt consistent point scale | Entire Team
+Break large tickets into smaller, measurable subtasks | Mason + Yu Chen
+Improve acceptance criteria for all Sprint 3 stories | Mason
+Optimize CI by reducing E2E runs and improving caching | Yangcheng
+Run E2E tests locally before pushing to remote branches | Entire Team
+Increase code-review discipline and PR size limits | Entire Team
+
+</div></div>
+<hr data-start="3053" data-end="3056">
+<p data-start="3058" data-end="3183" data-is-last-node="" data-is-only-node=""></p>
