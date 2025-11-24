@@ -96,8 +96,8 @@ Code Review Effectiveness
 * Review comments were meaningful, and PRs became more focused after tickets were broken down.
 * Adding pre-merge checks reduced the risk of regressions.
 
-<h3 data-start="2538" data-end="2572"><strong data-start="2542" data-end="2572">Action Items (with Owners)</strong></h3>
-<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
+### Action Items (with Owners)
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-33e50056-7fff-7872-9e9e-1b722d4e58d8"><div dir="ltr" style="margin-left:0pt;" align="left">
 Action Item | Owner
 -- | --
 Reduce point inflation and adopt consistent point scale | Entire Team
@@ -107,6 +107,4 @@ Optimize CI by reducing E2E runs and improving caching | Yangcheng
 Run E2E tests locally before pushing to remote branches | Entire Team
 Increase code-review discipline and PR size limits | Entire Team
 
-</div></div>
-<hr data-start="3053" data-end="3056">
-<p data-start="3058" data-end="3183" data-is-last-node="" data-is-only-node=""></p>
+</div></b>
