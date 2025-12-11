@@ -27,36 +27,27 @@ All committed Sprint 3 items were delivered, including both feature development 
 
 No major items slipped into the next sprint. Sprint 3 fully met its commitments.
 
-### What Worked Well
-1. UI/UX improvements were successfully delivered
-* Branding elements (logo, favicon) deployed.
-* Dark/light mode toggle improved accessibility and visual contrast.
-* Distance display and layout consistency significantly improved presentation quality.
+### ✅ What Went Well
 
-2. User interaction features performed reliably
-* Bookmarking worked well across sessions.
-* Contact forms for both users and restaurant owners functioned correctly and stored results in Firebase.
-* Yelp data attribution was implemented professionally.
+1. All Sprint Commitments Fully Delivered
+Every item planned for Sprint 3—including major features like group creation, LLM-powered tag generation, email verification, and the user profile—was completed on time. This shows strong alignment with our recalibrated estimation and improved task focus.
 
-3. CI/CD pipeline and branch protection improved code stability
-* Automatic deployments and protected branches ensured safer merges.
-* GitHub Actions correctly performed build checks before deployment.
+2. Effective Collaboration Across Roles
+The team coordinated well during feature-heavy work. Pairing on high-complexity tasks (e.g., group creation & invitation flow) improved throughput and shared understanding of the system’s architecture.
+
+3. Better Clarity Through Recalibrated Estimation
+Using a smaller, more realistic story-point scale allowed the team to plan a sprint that matched both capacity and complexity. This resulted in predictable, sustainable pacing.
 
 ### What Didn’t Work / Pain Points
 
-1. E2E tests caused severe delays during development
-* In Sprint 2, every push to any branch triggered the full E2E test suite.
-* GitHub Actions had limited parallel workers → long queues.
-* Dependencies had to be installed on every run, increasing workflow duration.
-* This slowed down PR reviews and overall development speed.
+1. Some Tickets Were Still Too Large
+Even with the recalibrated scale, a few tickets—particularly those involving new flows or backend + frontend integration—were broader than expected. This made estimation harder and increased the cognitive load during development.
 
-2. Story point estimates were too large
-* Many issues were assigned 8–13 points even when actual complexity was moderate.
-* This inflated the Sprint 2 velocity and made capacity planning unreliable.
+2. Acceptance Criteria Lacked Precision
+Several tickets did not fully specify edge cases, error states, or UI variations. Developers often had to clarify details mid-sprint, which led to small delays and fragmented focus.
 
-3. Ticket granularity was insufficient
-* Several issues combined frontend UI, backend integration, and deployment steps.
-* Breaking them down would have improved clarity and load distribution.
+3. No Shared Template for Refinement or Ticket Structure
+Tickets varied in detail and formatting. Without a unified approach, some requirements were interpreted differently, making it harder to estimate consistently across team members.
 
 ## Ticket Quality Improvements:
 
