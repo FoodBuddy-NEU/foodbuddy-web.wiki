@@ -111,7 +111,7 @@ Roles & Focus Areas:
 
 No major availability risks identified.
 
-Sprint 4 Workload Chart
+#### Sprint 4 Workload Chart
 
 <html><head></head><body>
 # | Ticket Title | Effort Points | Status
@@ -129,8 +129,6 @@ Sprint 4 Workload Chart
 64 | Improve profile edit page + preset avatars + detailed errors | 5 | Done
 
 </body></html>
-
-
 
 ### 4. Buffer for New Practices
 
