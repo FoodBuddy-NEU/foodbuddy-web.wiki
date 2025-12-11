@@ -113,22 +113,22 @@ No major availability risks identified.
 
 #### Sprint 4 Workload Chart
 
-Num | Ticket Title | Effort Points | Status
+Num | Ticket Title | Effort Points
 -- | -- | -- | --
-21 | Bill-splitting tool with tax/tip calculation | 13 | In Progress
-18 | Enable pre-ordering function | 13 | In Progress
-47 | Implement group search by username and restaurant name | 3 | In Progress
-48 | Implement group search by filtering by date and group name | 3 | In Progress
-65 | Add dining time & restaurant selection in group page + time-based restaurant filter | 8 | In Progress
-69 | Implement profile display from friend list | 5 | In Progress
-71 | Enable public & private group access and display | 8 | In Progress
-58 | Fix filter color issue under dark mode | 3 | Done
-59 | Fix navigation bar display bug on mobile | 3 | Done
-63 | Improve theme adaptation & UI consistency | 3 | Done
-64 | Improve profile edit page + preset avatars + detailed errors | 5 | Done
+21 | Bill-splitting tool with tax/tip calculation | 13 
+18 | Enable pre-ordering function | 13 
+47 | Implement group search by username and restaurant name | 3 
+48 | Implement group search by filtering by date and group name | 3 
+65 | Add dining time & restaurant selection in group page + time-based restaurant filter | 8 
+69 | Implement profile display from friend list | 5 
+71 | Enable public & private group access and display | 8 
+58 | Fix filter color issue under dark mode | 3 
+59 | Fix navigation bar display bug on mobile | 3 
+63 | Improve theme adaptation & UI consistency | 3 
+64 | Improve profile edit page + preset avatars + detailed errors | 5 
 
 
-### 4. Buffer for New Practices
+### 3. Buffer for New Practices
 
 We intentionally reserved time for:
 
