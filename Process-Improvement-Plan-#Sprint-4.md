@@ -52,41 +52,46 @@ Tickets varied in detail and formatting. Without a unified approach, some requir
 ## Ticket Quality Improvements:
 
 ### 1. Improved Granularity
-Limit large issues and break them into sub-tasks.
+In Sprint 3, several issues turned out to be broader than expected. For Sprint 4, we aligned on clearer boundaries:
 
-Target scale:
-* 1–3 points: small UI updates, styling fixes, static text changes
-* 5–8 points: feature additions with moderate complexity
-* 13+ points: reserved only for multi-layer features and split whenever possible
+* A ticket should represent one user action or flow, not an entire feature.
+* Anything above 8 points gets automatically broken down or re-estimated.
+* UI work and backend logic should be separated unless they are tightly coupled.
 
-Ensure each ticket has:
-* Clear acceptance criteria
-* Clear definition of done
-* Assigned owner(s)
+Impact on Sprint 4:
+* This allowed us to break larger features (e.g., bill-splitting, pre-ordering, group filters) into clearer, more testable chunks, which improved sizing accuracy.
 
 
 ### 2. Enhanced Acceptance Criteria
 
-All Sprint 3 tickets include:
-* Specific functional outputs
-* UI/UX expectations
-* Error-handling behaviors
-* Deployment expectation (if applicable)
+We simplified our format to make tickets easier to implement and test:
+
+Each ticket now must include:
+* Main success criteria
+* 1–2 edge cases
+* Expected behavior on mobile + light/dark mode (if UI-related)
+
+Impact on Sprint 4:
+Tickets like filter color fix, mobile navbar fix, and group access toggle now have clearer, testable expectations.
 
 ### 3. Better Estimation Practices
-* Use Sprint 2 data to calibrate point sizes (we previously overestimated).
-* Smaller point granularity results in more accurate velocity tracking.
+To address inconsistent sizing from earlier sprints, we introduced small tweaks:
+* Use a reference task for 3, 5, and 8 points.
+* Quickly check for hidden complexity (API, validation, mobile UI).
+* Re-estimate if AC changes during refinement.
 
-### 4. CI/CD-Related Process Improvements
-* E2E testing now only runs on main branch
-* This prevents unnecessary test runs on feature branches.
+Impact on Sprint 4:
+Group search tickets (#47, #48) and profile-related tasks (#63, #64, #69) were sized more consistently as smaller pieces of work.
 
-Developers first run E2E tests locally with more parallel workers than GitHub’s limit. → Faster debugging and fewer wasted CI cycles.
+<h2 data-start="1926" data-end="1965">Specific Improvements Implemented</h2>
+<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex w-fit flex-col-reverse">
+Improvement | Owner
+-- | --
+Splitting large feature requests into smaller tasks | Mason
+Adding edge cases + mobile behavior to AC | Yu Chen
+Quick refinement check-in during standups | Entire Team
 
-CI workflow improved:
-* Cache dependencies
-* Separate unit tests from E2E tests
-* Run quick lint/tests on PR branches
+</div></div>
 
 ## Sprint 3 Capacity Planning:
 
