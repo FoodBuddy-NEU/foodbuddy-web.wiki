@@ -113,7 +113,7 @@ No major availability risks identified.
 
 #### Sprint 4 Workload Chart
 
-# | Ticket Title | Effort Points | Status
+Num | Ticket Title | Effort Points | Status
 -- | -- | -- | --
 21 | Bill-splitting tool with tax/tip calculation | 13 | In Progress
 18 | Enable pre-ordering function | 13 | In Progress
