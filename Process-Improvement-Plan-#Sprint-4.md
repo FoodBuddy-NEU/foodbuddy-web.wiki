@@ -114,14 +114,14 @@ No major availability risks identified.
 #### Sprint 4 Workload Chart
 
 Num | Ticket Title | Effort Points
--- | -- | -- | --
-21 | Bill-splitting tool with tax/tip calculation | 13 
-18 | Enable pre-ordering function | 13 
-47 | Implement group search by username and restaurant name | 3 
-48 | Implement group search by filtering by date and group name | 3 
-65 | Add dining time & restaurant selection in group page + time-based restaurant filter | 8 
-69 | Implement profile display from friend list | 5 
-71 | Enable public & private group access and display | 8 
+-- | -- | -- 
+21 | Bill-splitting tool with tax/tip calculation | 13
+18 | Enable pre-ordering function | 13
+47 | Implement group search by username and restaurant name | 3
+48 | Implement group search by filtering by date and group name | 3
+65 | Add dining time & restaurant selection in group page + time-based restaurant filter | 8
+69 | Implement profile display from friend list | 5
+71 | Enable public & private group access and display | 8
 58 | Fix filter color issue under dark mode | 3 
 59 | Fix navigation bar display bug on mobile | 3 
 63 | Improve theme adaptation & UI consistency | 3 
