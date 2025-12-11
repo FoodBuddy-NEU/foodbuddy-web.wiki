@@ -113,6 +113,7 @@ No major availability risks identified.
 
 Sprint 4 Workload Chart
 
+<html><head></head><body>
 # | Ticket Title | Effort Points | Status
 -- | -- | -- | --
 21 | Bill-splitting tool with tax/tip calculation | 13 | In Progress
@@ -126,6 +127,8 @@ Sprint 4 Workload Chart
 59 | Fix navigation bar display bug on mobile | 3 | Done
 63 | Improve theme adaptation & UI consistency | 3 | Done
 64 | Improve profile edit page + preset avatars + detailed errors | 5 | Done
+
+</body></html>
 
 
 
