@@ -45,3 +45,5 @@ Blockers Discussed:
 * Profile image fallback behavior caused layout shifts on mobile; resolved with additional responsive styling.
 * Theme adaptation revealed several hidden dark-mode/light-mode inconsistencies that needed cleanup.
 * Minor validation errors surfaced in the profile edit page during QA and were addressed before final testing.
+
+<img width="1000" height="500" alt="output" src="https://github.com/user-attachments/assets/f39ae0e9-a19f-4d37-9a5a-4fe1de95c733" />
