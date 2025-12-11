@@ -82,6 +82,8 @@ To address inconsistent sizing from earlier sprints, we introduced small tweaks:
 Impact on Sprint 4:
 Group search tickets (#47, #48) and profile-related tasks (#63, #64, #69) were sized more consistently as smaller pieces of work.
 
+### 4. Specific Improvements Implemented
+
 Improvement | Owner
 -- | --
 Splitting large feature requests into smaller tasks | Mason
