@@ -91,34 +91,56 @@ Adding edge cases + mobile behavior to AC | Yu Chen
 Quick refinement check-in during standups | Entire Team
 
 
-## Sprint 3 Capacity Planning:
+## Sprint 4 Capacity Planning:
 
 ### 1. Velocity Basis
-Because Sprint 2 story points were inflated, we recalibrated our estimation scale in Sprint 3.
-Thus, although Sprint 3 velocity appears lower numerically, the team’s actual productivity has not decreased—the points are simply estimated in smaller chunks.
+
+Sprint 3 completed velocity: 53 points
+Adjusted Sprint 4 capacity: 45–50 points
+(Accounts for testing, review, and our new ticket-quality practices)
+
+After removing #17 and #22, the active Sprint 4 workload lands within this target range once completed items are excluded from the point calculation. This results in a balanced sprint with enough room for quality improvements and feature stabilization.
 
 ### 2. Team Availability
-All team members are available for the full sprint, but with the following considerations:
-One member assisting with API integration
+All members are fully available for Sprint 4.
 
-<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-fddb58bd-7fff-3e25-f84d-1634b2cd38f8"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Based on realistic velocity and new point scale, Sprint 3 commits to:</span></p><div dir="ltr" style="margin-left:0pt;" align="left">
-Task | Effort Points | Assignee
--- | -- | --
-Implement restaurant search by “healthy” and “low-cost” tags (#16) | 3 | Yu Chen
-Tag deals with “Solo-Meal” (#15) | 3 | Yu Chen
-Group creation & invitation (#14) | 13 | Mason & Yangcheng
-Implement API for tags using LLM (#13) | 13 | Yu Chen
-Fix light mode tag display issue (#46) | 8 | Yu Chen
-Implement user profile (#50) | 5 | Yu Chen
-Implement Email verification (#55) | 8 | Yu Chen
+Roles & Focus Areas:
+* Yu Chen: UI polishing, profile features, theme consistency, API refinements
+* Yangcheng: Group search, filtering logic, restaurant selection
+* Mason: Ticket refinement, E2E testing, code reviews, user-flow consistency
 
-</div></b>
+No major availability risks identified.
+
+Sprint 4 Workload Chart
+
+# | Ticket Title | Effort Points | Status
+-- | -- | -- | --
+21 | Bill-splitting tool with tax/tip calculation | 13 | In Progress
+18 | Enable pre-ordering function | 13 | In Progress
+47 | Implement group search by username and restaurant name | 3 | In Progress
+48 | Implement group search by filtering by date and group name | 3 | In Progress
+65 | Add dining time & restaurant selection in group page + time-based restaurant filter | 8 | In Progress
+69 | Implement profile display from friend list | 5 | In Progress
+71 | Enable public & private group access and display | 8 | In Progress
+58 | Fix filter color issue under dark mode | 3 | Done
+59 | Fix navigation bar display bug on mobile | 3 | Done
+63 | Improve theme adaptation & UI consistency | 3 | Done
+64 | Improve profile edit page + preset avatars + detailed errors | 5 | Done
+
+
 
 ### 4. Buffer for New Practices
 
-Allocate buffer for:
-* Running local E2E tests prior to merging
-* Code review improvements
-* Ticket refinement meetings
+We intentionally reserved time for:
 
-This ensures new processes do not negatively impact delivery.
+🔹 Local E2E Testing
+
+Focus on high-complexity flows: bill-splitting, pre-ordering, group filters.
+
+🔹 Strengthened Code Reviews
+
+Checklist now covers:
+* AC completeness
+* Mobile responsiveness
+* Light/dark mode behavior
+* Error/validation states
