@@ -1,4 +1,4 @@
-## Sprint 2 Retrospective Analysis documented:
+## Sprint 3 Retrospective Analysis documented:
 
 ### Sprint Velocity
 * Planned story points: ~53
