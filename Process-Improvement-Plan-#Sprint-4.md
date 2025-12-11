@@ -11,19 +11,19 @@ Because Sprint 3 used a recalibrated story-point scale (smaller, more precise po
 All committed Sprint 3 items were delivered, including both feature development and quality-of-life improvements:
 
 #### Feature Implementations
-Restaurant search by “healthy” and “low-cost” tags (#16)
-Tagging restaurant deals with “Solo-Meal” (#15)
-Group creation & invitation flow (#14)
-LLM-powered tag generation API (#13)
-User profile page (#50)
-Email verification flow (#55)
-Bug Fixes + UI Polish
-Light-mode tag display issue resolved (#46)
+* Restaurant search by “healthy” and “low-cost” tags (#16)
+* Tagging restaurant deals with “Solo-Meal” (#15)
+* Group creation & invitation flow (#14)
+* LLM-powered tag generation API (#13)
+* User profile page (#50)
+* Email verification flow (#55)
+* Bug Fixes + UI Polish
+* Light-mode tag display issue resolved (#46)
 
 #### Process Improvements
-Local E2E test runs integrated into workflow
-Expanded code review practices
-Ticket refinement ceremonies added to maintain clarity and alignment
+* Local E2E test runs integrated into workflow
+* Expanded code review practices
+* Ticket refinement ceremonies added to maintain clarity and alignment
 
 No major items slipped into the next sprint. Sprint 3 fully met its commitments.
 
