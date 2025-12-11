@@ -47,3 +47,48 @@ Blockers Discussed:
 * Minor validation errors surfaced in the profile edit page during QA and were addressed before final testing.
 
 <img width="1000" height="500" alt="output" src="https://github.com/user-attachments/assets/f39ae0e9-a19f-4d37-9a5a-4fe1de95c733" />
+
+### 🏁 Sprint Review with Product Owner (Sprint 3)
+
+- Product Owner Demonstration
+- Format: Live demo held during class, showcasing the progress and completed features from Sprint 3 through the deployed FoodBuddy application.
+
+During the session, the team demonstrated all major Sprint 3 deliverables, including:
+* Tag-based restaurant search (healthy, low-cost)
+* Group search improvements (username, date, and group name)
+* Early UI cleanup and dark/light mode refinements
+* Email verification flow
+* User profile updates and display enhancements
+* Backend support for new filtering logic and LLM-driven tag processing
+
+#### Product Owner Feedback
+
+The Product Owner (PO) expressed satisfaction with the progress shown in Sprint 3 and confirmed that the team was moving in the right direction. He highlighted that the functionality delivered during this sprint demonstrated clear improvement over Sprint 2, especially in system reliability and UI flow completeness.
+
+However, he also outlined several important areas for continued refinement before the final release:
+
+##### 1. Continue Polishing UI Consistency (High Priority)
+While improvements were visible, the PO emphasized that additional refinement is needed to make the interface feel cohesive:
+* Resolve remaining dark/light mode inconsistencies
+* Polish visual spacing, color contrast, and typography
+* Ensure predictable UI behavior across components
+
+He noted that the app is functional but still visually uneven in certain areas.
+
+##### 2. Perform Usability Studies to Strengthen Overall UX
+The PO encouraged the team to begin formal—or even lightweight—usability checks:
+* Observe how new users navigate group creation and search
+* Identify friction points or unclear flows
+* Improve labeling, instructions, and visual hierarchy
+
+He emphasized that FoodBuddy is reaching a feature-complete stage, making UX refinement the next major focus.
+
+##### 3. Further Improve Group-Related Features
+
+Group features are central to FoodBuddy’s value, and the PO asked for deeper improvements, including:
+* More intuitive group-search interactions
+* Smoother navigation between group and restaurant views
+* Clearer access states (public vs. private groups)
+* Better consistency in how group information is displayed
+
+These enhancements will make group dining coordination more seamless and appealing.
