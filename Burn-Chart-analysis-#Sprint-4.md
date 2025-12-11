@@ -1,4 +1,4 @@
-<img width="3176" height="826" alt="710c9737d486ceb6249d995ca04dc5b5" src="https://github.com/user-attachments/assets/1d61d2e5-7ab6-4864-99ce-31c70e0db28a" />
+<img width="3176" height="526" alt="710c9737d486ceb6249d995ca04dc5b5" src="https://github.com/user-attachments/assets/1d61d2e5-7ab6-4864-99ce-31c70e0db28a" />
 
 ### 🔥 Sprint 4 Burndown Chart Reflection
 
