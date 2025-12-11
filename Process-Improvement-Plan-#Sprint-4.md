@@ -127,7 +127,7 @@ Num | Ticket Title | Effort Points
 63 | Improve theme adaptation & UI consistency | 3 
 64 | Improve profile edit page + preset avatars + detailed errors | 5 
 
-13 + 13 + 3 + 3 + 8 + 5 + 8 = 53 points
+67 points Total
 
 ### 3. Buffer for New Practices
 
