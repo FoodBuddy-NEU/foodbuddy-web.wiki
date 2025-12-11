@@ -61,7 +61,6 @@ In Sprint 3, several issues turned out to be broader than expected. For Sprint 4
 Impact on Sprint 4:
 * This allowed us to break larger features (e.g., bill-splitting, pre-ordering, group filters) into clearer, more testable chunks, which improved sizing accuracy.
 
-
 ### 2. Enhanced Acceptance Criteria
 
 We simplified our format to make tickets easier to implement and test:
@@ -83,13 +82,14 @@ To address inconsistent sizing from earlier sprints, we introduced small tweaks:
 Impact on Sprint 4:
 Group search tickets (#47, #48) and profile-related tasks (#63, #64, #69) were sized more consistently as smaller pieces of work.
 
-<h2 data-start="1926" data-end="1965">Specific Improvements Implemented</h2>
-<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex w-fit flex-col-reverse">
+<html><head></head><body>
 Improvement | Owner
 -- | --
 Splitting large feature requests into smaller tasks | Mason
 Adding edge cases + mobile behavior to AC | Yu Chen
 Quick refinement check-in during standups | Entire Team
+
+</body></html>
 
 </div></div>
 
