@@ -82,16 +82,12 @@ To address inconsistent sizing from earlier sprints, we introduced small tweaks:
 Impact on Sprint 4:
 Group search tickets (#47, #48) and profile-related tasks (#63, #64, #69) were sized more consistently as smaller pieces of work.
 
-<html><head></head><body>
 Improvement | Owner
 -- | --
 Splitting large feature requests into smaller tasks | Mason
 Adding edge cases + mobile behavior to AC | Yu Chen
 Quick refinement check-in during standups | Entire Team
 
-</body></html>
-
-</div></div>
 
 ## Sprint 3 Capacity Planning:
 
