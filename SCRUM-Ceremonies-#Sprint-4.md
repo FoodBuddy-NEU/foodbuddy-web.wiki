@@ -92,3 +92,16 @@ Group features are central to FoodBuddy’s value, and the PO asked for deeper i
 * Better consistency in how group information is displayed
 
 These enhancements will make group dining coordination more seamless and appealing.
+
+### 🌀 Sprint 4 Retrospective
+
+#### 📊 Velocity Analysis
+* Sprint 3 Velocity: ~53 points
+* Sprint 4 Planned: ~45–50 points (after recalibrating and accounting for early academic deadlines)
+* Sprint 4 Actual: ~67 points completed (including several items finished early or carried in as UI polish)
+
+#### Comparison & Lessons Learned
+Sprint 4 exceeded its planned capacity because several polishing tasks were completed earlier than expected, and the team regained strong momentum in the second half of the sprint. Unlike earlier sprints, the story-point scale remained consistent, tasks were more granular, and velocity reflected actual productivity rather than inflated estimates.
+
+The burndown chart shows a slow start due to academic constraints, followed by rapid progress and tight alignment with the ideal burn line by the final days — indicating improved predictability and sustainable throughput.
+
