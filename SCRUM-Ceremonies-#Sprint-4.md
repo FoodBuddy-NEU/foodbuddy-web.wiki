@@ -105,3 +105,34 @@ Sprint 4 exceeded its planned capacity because several polishing tasks were comp
 
 The burndown chart shows a slow start due to academic constraints, followed by rapid progress and tight alignment with the ideal burn line by the final days — indicating improved predictability and sustainable throughput.
 
+#### ✅ Process Retrospective
+
+What Went Well
+1. All Sprint 4 commitments were completed
+* Despite a delayed start, every planned Sprint 4 story was finished — including major features such as bill-splitting, pre-ordering, dining filters, and group access permissions.
+
+2. UI/UX consistency improved significantly
+* Theme adaptation, dark/light mode adjustments, and multiple bug fixes created a more cohesive visual experience across the app.
+
+3. Group-related features reached full functionality
+* This included search improvements, filters, access permissions, and smoother transitions between group pages.
+
+4. Ticket granularity and estimation accuracy improved
+* Thanks to the revised ticket-creation process, Sprint 4 tasks were smaller, more focused, and easier to track and complete.
+
+5. Strong mid–late sprint acceleration
+* Once academic deadlines passed, the team collaborated efficiently — reflected in the steep downward burn throughout days 6–14.
+
+#### 🚧 What Could Be Better
+
+1. Slow start due to timing and external workload
+* The early flatline on the burndown chart reflects several days of minimal progress because of exams and capstone deliverables.
+
+2. Remaining UI inconsistencies surfaced late
+* Even though theme adaptation improved, light/dark mode issues continued appearing throughout the sprint, requiring reactive fixes.
+
+3. Large feature items still created clustered progress
+* Bill-splitting and pre-ordering were both high-complexity tasks, causing the burn to drop in large steps rather than steady increments.
+
+4. Limited usability testing before implementation
+* Some UX friction points were only identified after features were built; earlier testing would have reduced rework.
