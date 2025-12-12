@@ -136,3 +136,17 @@ What Went Well
 
 4. Limited usability testing before implementation
 * Some UX friction points were only identified after features were built; earlier testing would have reduced rework.
+
+#### 🧪 New Practices Evaluation
+
+Testing
+* Local E2E testing before PRs helped detect regressions early.
+* Complex flows like group access and bill-splitting benefited from more targeted test cases.
+
+CI/CD Stability
+* Caching and separating lint/unit tests from full E2E runs reduced CI wait times late in the sprint.
+* Pipeline speed improved, but remains an area for long-term optimization.
+
+Code Review Quality
+* Reviews became more focused after ticket granularity improved.
+* More consistent use of checklists increased UI reliability and prevented regressions across themes and screen sizes.
