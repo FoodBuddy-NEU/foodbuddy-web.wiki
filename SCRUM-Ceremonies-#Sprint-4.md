@@ -46,7 +46,7 @@ Blockers Discussed:
 * Theme adaptation revealed several hidden dark-mode/light-mode inconsistencies that needed cleanup.
 * Minor validation errors surfaced in the profile edit page during QA and were addressed before final testing.
 
-<img width="1000" height="500" alt="output" src="https://github.com/user-attachments/assets/f39ae0e9-a19f-4d37-9a5a-4fe1de95c733" />
+<img width="3176" height="526" alt="710c9737d486ceb6249d995ca04dc5b5" src="https://github.com/user-attachments/assets/1d61d2e5-7ab6-4864-99ce-31c70e0db28a" />
 
 ### 🏁 Sprint Review with Product Owner (Sprint 3)
 
